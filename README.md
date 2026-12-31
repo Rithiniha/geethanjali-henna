@@ -4,13 +4,13 @@ This is a responsive, static website. Open `index.html` in a browser to preview 
 
 ## Add photos
 
-To add the artist portrait, place the photo in `assets` and set `artistPhoto` in `site.js` to a path such as `'assets/artist.jpg'`.
+The artist portrait is stored at `assets/artist-portrait.jpg`. Replace that file to update the About Us image.
 
 Gallery photos live in `assets/gallery` as `mehendi-01.jpg` through `mehendi-15.jpg`. Replace these files to update the gallery. The gallery displays three square previews at a time. Change `galleryPhotos` in `site.js` and the photo check in `build.mjs` if you need different file names or a different number of photos.
 
 ## Enquiries
 
-The form prepares a message and opens WhatsApp for the visitor to send. It includes the selected service and any optional event details. The website does not store enquiries. Contact links also provide direct access to WhatsApp, email, Instagram and the supplied Google links.
+The form prepares a message and opens WhatsApp for the visitor to send. It includes the selected service and any optional event details. Sheroes enquiries open the Sheroes WhatsApp number. Balloonstudio enquiries go to the main Geethanjali WhatsApp number, and the partner card links directly to Balloonstudio on Instagram. The website does not store enquiries.
 
 ## Deploy to Vercel
 

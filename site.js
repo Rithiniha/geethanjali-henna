@@ -1,6 +1,6 @@
 const services = [
   'Bridal Mehendi', 'Bridesmaid Mehendi', 'Engagement Mehendi',
-  'Arabic Mehendi', 'Indo-Arabic Mehendi', 'Guest Mehendi',
+  'Arabic Mehendi', 'Guest Mehendi',
   'Leg Mehendi', 'Baby Shower Mehendi', 'Puberty Function Mehendi'
 ];
 
@@ -17,21 +17,8 @@ services.forEach(service => {
   card.append(title);
   grid.append(card);
 });
-const bookableServices = [...services, 'Saree Pleating'];
+const bookableServices = [...services, 'Saree Pleating', 'Sheroes Make-up Artist', 'Balloonstudio'];
 bookableServices.forEach(service => select.add(new Option(service, service)));
-
-// Set this to a relative path, such as 'assets/artist.jpg', to show a portrait.
-const artistPhoto = '';
-if (artistPhoto) {
-  const portrait = document.querySelector('.artist-placeholder');
-  const image = document.createElement('img');
-  image.src = artistPhoto;
-  image.alt = 'Geethanjali, founder of Geethanjali Mehendi Art';
-  portrait.replaceChildren(image);
-  portrait.classList.add('has-photo');
-  portrait.removeAttribute('role');
-  portrait.removeAttribute('aria-label');
-}
 
 const gallery = document.querySelector('#gallery-grid');
 const galleryPhotos = Array.from({length: 15}, (_, i) =>
@@ -246,7 +233,8 @@ document.querySelector('#enquiry-form').addEventListener('submit', event => {
   ];
   if (data.get('date')) lines.push('Event date: ' + data.get('date'));
   if (String(data.get('message')).trim()) lines.push('Details: ' + String(data.get('message')).trim());
-  const url = 'https://wa.me/918807940818?text=' + encodeURIComponent(lines.join('\n'));
+  const recipient = data.get('service') === 'Sheroes Make-up Artist' ? '918248667971' : '918807940818';
+  const url = 'https://wa.me/' + recipient + '?text=' + encodeURIComponent(lines.join('\n'));
   window.open(url, '_blank', 'noopener,noreferrer');
   const hint = document.querySelector('#form-hint');
   hint.textContent = 'WhatsApp should open with your enquiry. ';

@@ -82,15 +82,14 @@ p { color: var(--muted); line-height: 1.72; font-size: 16px; }
 .section { padding: clamp(65px, 8vw, 112px) 0; scroll-margin-top: 10px; }
 .about-section { background: var(--cream); border-top: 1px solid var(--line); padding-bottom: 0; }
 .about-grid { display: grid; grid-template-columns: minmax(260px, .8fr) 1.2fr; align-items: center; gap: clamp(42px, 7vw, 108px); }
-.artist-placeholder { min-height: 390px; aspect-ratio: 4 / 4.6; max-height: 520px; border: 6px solid #fff1d9; outline: 1px solid var(--line); border-radius: 48% 48% 12px 12px; background: linear-gradient(145deg, #e9e1ce, #f5ead6); color: var(--green); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; box-shadow: 0 12px 25px rgba(80, 35, 22, .17); }
-.portrait-art { width: min(90%, 330px); max-height: 80%; }
-.artist-placeholder.has-photo { padding: 0; overflow: hidden; }
-.artist-placeholder img, .gallery-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.artist-placeholder.has-photo img { min-height: 390px; }
-.artist-placeholder span, .gallery-card figcaption { font-size: 12px; color: var(--muted); letter-spacing: .5px; }
+.artist-portrait { width: min(100%, 385px); margin-inline: auto; aspect-ratio: 575 / 807; border: 6px solid #fff1d9; outline: 1px solid var(--line); border-radius: 48% 48% 12px 12px; overflow: hidden; background: #f8f5ef; box-shadow: 0 12px 25px rgba(80, 35, 22, .17); }
+.artist-portrait img, .gallery-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.artist-portrait img { object-position: center top; }
 .section-title { font-size: clamp(38px, 4.5vw, 66px); line-height: 1.08; letter-spacing: -.045em; margin: 10px 0 16px; }
 .about-copy h3, .enquiry-form h3 { font-family: var(--serif); font-size: 23px; font-weight: 400; margin: 16px 0 12px; }
 .about-copy p + p { margin-top: 12px; }
+.certification-badge { display: inline-flex; align-items: center; gap: 9px; padding: 10px 16px; border: 1px solid #c79a4d; border-radius: 30px; background: var(--maroon); color: #fff1d9; font-size: 14px; box-shadow: 0 4px 10px rgba(66, 18, 21, .15); }
+.certification-badge svg { width: 20px; height: 20px; flex: none; color: #e6bc67; }
 .about-note { color: var(--green); font-family: var(--serif); font-style: italic; font-size: 18px; }
 .about-features { position: relative; overflow: hidden; margin-top: clamp(48px, 6vw, 84px); padding: clamp(28px, 3.5vw, 52px) 0; background: #efe3cf; border-block: 1px solid var(--line); }
 .feature-grid { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
@@ -166,6 +165,13 @@ body.dialog-open { overflow: hidden; }
 .contact-links span { color: var(--muted); }
 .contact-links strong { color: var(--green); font-weight: 600; overflow-wrap: anywhere; }
 .contact-links a:hover strong, .extra-link:hover { text-decoration: underline; }
+.partner-boxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+.partner-box { min-width: 0; padding: 15px; border: 1px solid rgba(229, 197, 148, .55); border-radius: 10px; background: rgba(255, 239, 205, .09); }
+.partner-box h3 { margin-bottom: 9px; color: #fff0d8; font: 400 19px/1.25 var(--serif); }
+.partner-box a { display: flex; align-items: center; gap: 7px; color: #f5dfbd; font-size: 13px; overflow-wrap: anywhere; }
+.partner-box a + a { margin-top: 8px; }
+.partner-box a:hover { text-decoration: underline; }
+.partner-box a svg { width: 19px; height: 19px; flex: none; }
 .enquiry-form { border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--deep); padding: clamp(22px, 3vw, 38px); display: grid; gap: 8px; box-shadow: 0 8px 22px rgba(35, 10, 12, .2); }
 .enquiry-form h3 { margin: 0 0 8px; font-size: 29px; color: var(--maroon); }
 .enquiry-form label { font-size: 14px; font-weight: 600; color: var(--green); margin-top: 5px; }
@@ -210,8 +216,9 @@ textarea { resize: vertical; }
   .hero-art img { width: 100%; }
   .hero-bottom { padding: 7px 0 19px; }
   .about-grid, .enquiry-grid { grid-template-columns: 1fr; gap: 28px; }
-  .artist-placeholder { width: min(100%, 340px); min-height: 300px; margin-inline: auto; }
+  .artist-portrait { width: min(100%, 340px); }
   .about-copy { order: -1; }
+  .partner-boxes { grid-template-columns: 1fr; }
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 12px; }
   .feature-icon { width: 58px; height: 58px; margin-bottom: 9px; }
   .feature-icon svg { width: 24px; height: 24px; }
