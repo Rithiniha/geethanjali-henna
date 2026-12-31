@@ -21,9 +21,10 @@ const bookableServices = [...services, 'Saree Pleating', 'Sheroes Make-up Artist
 bookableServices.forEach(service => select.add(new Option(service, service)));
 
 const gallery = document.querySelector('#gallery-grid');
-const galleryPhotos = Array.from({length: 15}, (_, i) =>
-  'assets/gallery/mehendi-' + String(i + 1).padStart(2, '0') + '.jpg'
-);
+const galleryPhotos = [
+  ...Array.from({length: 5}, (_, i) => 'assets/gallery/featured-' + String(i + 1).padStart(2, '0') + '.jpg'),
+  ...Array.from({length: 15}, (_, i) => 'assets/gallery/mehendi-' + String(i + 1).padStart(2, '0') + '.jpg')
+];
 const pageSize = 3;
 const pageCount = Math.ceil(galleryPhotos.length / pageSize);
 let galleryPage = 0;

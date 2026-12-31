@@ -10,6 +10,11 @@ for (const file of files) {
   if (!existsSync(join(root, file))) throw new Error('Missing site file: ' + file);
 }
 // Catch missing gallery files before publishing.
+for (let i = 1; i <= 5; i++) {
+  const photo = 'assets/gallery/featured-' + String(i).padStart(2, '0') + '.jpg';
+  if (!existsSync(join(root, photo))) throw new Error('Missing gallery photo: ' + photo);
+}
+
 for (let i = 1; i <= 15; i++) {
   const photo = 'assets/gallery/mehendi-' + String(i).padStart(2, '0') + '.jpg';
   if (!existsSync(join(root, photo))) throw new Error('Missing gallery photo: ' + photo);
