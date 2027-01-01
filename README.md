@@ -10,7 +10,7 @@ Gallery photos live in `assets/gallery` as `mehendi-01.jpg` through `mehendi-15.
 
 ## Enquiries
 
-The form prepares a message and opens WhatsApp for the visitor to send. It includes the selected service and any optional event details. Sheroes enquiries open the Sheroes WhatsApp number. Balloonstudio enquiries go to the main Geethanjali WhatsApp number, and the partner card links directly to Balloonstudio on Instagram. The website does not store enquiries.
+The form prepares a message and opens WhatsApp for the visitor to send. It includes the selected service and any optional event details. Sheroes enquiries open the Sheroes WhatsApp number. Balloonstudio enquiries open its WhatsApp number. The partner card also links to Balloonstudio on Instagram. The website does not store enquiries.
 
 ## Deploy to Vercel
 

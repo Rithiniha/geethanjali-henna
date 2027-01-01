@@ -88,8 +88,6 @@ p { color: var(--muted); line-height: 1.72; font-size: 16px; }
 .section-title { font-size: clamp(38px, 4.5vw, 66px); line-height: 1.08; letter-spacing: -.045em; margin: 10px 0 16px; }
 .about-copy h3, .enquiry-form h3 { font-family: var(--serif); font-size: 23px; font-weight: 400; margin: 16px 0 12px; }
 .about-copy p + p { margin-top: 12px; }
-.certification-badge { display: inline-flex; align-items: center; gap: 9px; padding: 10px 16px; border: 1px solid #c79a4d; border-radius: 30px; background: var(--maroon); color: #fff1d9; font-size: 14px; box-shadow: 0 4px 10px rgba(66, 18, 21, .15); }
-.certification-badge svg { width: 20px; height: 20px; flex: none; color: #e6bc67; }
 .about-note { color: var(--green); font-family: var(--serif); font-style: italic; font-size: 18px; }
 .about-features { position: relative; overflow: hidden; margin-top: clamp(48px, 6vw, 84px); padding: clamp(28px, 3.5vw, 52px) 0; background: #efe3cf; border-block: 1px solid var(--line); }
 .feature-grid { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
