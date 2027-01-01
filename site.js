@@ -234,7 +234,11 @@ document.querySelector('#enquiry-form').addEventListener('submit', event => {
   ];
   if (data.get('date')) lines.push('Event date: ' + data.get('date'));
   if (String(data.get('message')).trim()) lines.push('Details: ' + String(data.get('message')).trim());
-  const recipient = data.get('service') === 'Sheroes Make-up Artist' ? '918248667971' : '918807940818';
+  const recipients = {
+    'Sheroes Make-up Artist': '918248667971',
+    'Balloonstudio': '917402233424'
+  };
+  const recipient = recipients[data.get('service')] || '918807940818';
   const url = 'https://wa.me/' + recipient + '?text=' + encodeURIComponent(lines.join('\n'));
   window.open(url, '_blank', 'noopener,noreferrer');
   const hint = document.querySelector('#form-hint');
